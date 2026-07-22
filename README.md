@@ -6,7 +6,7 @@ Email Me 👉 ✉️ **mahulikarabhishek@gmail.com** For Project or Anything Els
 - 🔭 **I’m currently working on:** RestroBuddy  
 - 🌱 **I’m currently learning:** Java Full Stack
 - 💬 **Ask me about:** Tech Support
-- 📫 **How to reach me:** mahulikarabhishek@gmail.com
+- 📫 **How to reach me:** ma.coding2000@gmail.com
 
   <!-- Snake Game Repo View -->
 
